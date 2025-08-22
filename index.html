@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Meu Portfólio</title>
+</head>
+
+<body>
+    <div class="background-blur"></div>
+
+    <header class="container text-center position-relative">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUAfsHbFMoF19YhveMqaOlO2z9RVi4g-unkGpUEOOV77r5ue_sNmiSphgv5Nza8JXdYLA&usqp=CAU" alt="avatar pessoal" class="rounded-circle mt-5" width="150" height="150" />
+        <p class="lead mt-3">Olá! Eu sou uma estudante apaixonada por tecnologia e beleza.</p>
+        <h1>Estudante & Criadora</h1>
+        <p>
+            Atualmente curso a segunda série do Ensino Médio. Tenho formação em maquiagem e extensão de cílios,
+            e já estudei programação no primeiro ano do ensino médio. Sou proficiente em Java, HTML, PowerPoint e Word.
+        </p>
+        <p>Minhas habilidades</p>
+        <div>
+            <span class="badge bg-secondary">Java</span>
+            <span class="badge bg-secondary">HTML</span>
+            <span class="badge bg-secondary">PowerPoint</span>
+            <span class="badge bg-secondary">Word</span>
+            <span class="badge bg-secondary">Maquiagem</span>
+            <span class="badge bg-secondary">Extensão de Cílios</span>
+        </div>
+    </header>
+
+    <main class="container mt-5 position-relative">
+        <h2 class="text-center mb-4">Meus Projetos</h2>
+        <div class="row">
+            <!-- Projeto 1 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="img/projeto-1.png" class="card-img-top" alt="Imagem do Projeto 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Nome do Projeto 1</h5>
+                        <p class="card-text">Breve descrição do projeto. Você pode explicar o que ele faz, para que serve, etc.</p>
+                        <button class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modalProjeto1">Ver mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="img/projeto-2.png" class="card-img-top" alt="Imagem do Projeto 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Nome do Projeto 2</h5>
+                        <p class="card-text">Uma pequena explicação sobre este segundo projeto. Seja criativa!</p>
+                        <button class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modalProjeto2">Ver mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="img/projeto-3.png" class="card-img-top" alt="Imagem do Projeto 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Nome do Projeto 3</h5>
+                        <p class="card-text">Resumo do terceiro projeto. Você pode mostrar o que aprendeu fazendo ele.</p>
+                        <button class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modalProjeto3">Ver mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Projeto 1 -->
+    <div class="modal fade" id="modalProjeto1" tabindex="-1" aria-labelledby="modalProjeto1Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Nome do Projeto 1</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Descrição completa do Projeto 1. Fale sobre as ferramentas que usou, o que aprendeu e o que esse projeto significa para você.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Projeto 2 -->
+    <div class="modal fade" id="modalProjeto2" tabindex="-1" aria-labelledby="modalProjeto2Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Nome do Projeto 2</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Descrição completa do Projeto 2. Detalhe o processo, os desafios e o resultado final.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Projeto 3 -->
+    <div class="modal fade" id="modalProjeto3" tabindex="-1" aria-labelledby="modalProjeto3Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Nome do Projeto 3</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Descrição completa do Projeto 3. Mostre sua criatividade e o impacto do projeto.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container py-5 position-relative">
+        <h2>Entre em contato</h2>
+        <div>
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/Eu-julis">GitHub</a>
+        </div>
+        <p class="my-5 text-center">© Copyright 2024. Produzido por Julis</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
